@@ -28,11 +28,12 @@ Tables in the wiki:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/mountain-landscape-2031539_1920.jpg)
 
-<div align=”left”>
-	<a href=https://youtu.be/VR0KL8QVpEw?si=QZQ8lApiS1pAFoh1>
-		<img src=https://img.youtube.com/vi/VR0KL8QVpEw/o.jpg style=”width:100%;”>
+<div align="left">
+	<a href="https://www.youtube.com/watch?v=VR0KL8QVpEw">
+		<img src="https://img.youtube.com/vi/VR0KL8QVpEw/0.jpg" style="width:100%;">
 	</a>
 </div>
+
 
