@@ -1,7 +1,7 @@
 https://github.com/TechWriterChris/my-writing-samples/wiki/Home/
 
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
+1. [My Topic Title](#my-topic-title)
 2. [My topic subtitle](#my-topic-subtitle)
 
 # My Topic Title
@@ -30,8 +30,9 @@ Tables in the wiki:
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-      </a>
+<div align=”left”>
+	<a href=https://youtu.be/VR0KL8QVpEw?si=QZQ8lApiS1pAFoh1>
+		<img src=https://img.youtube.com/vi/VR0KL8QVpEw/o.jpg style=”width:100%;”>
+	</a>
 </div>
+
