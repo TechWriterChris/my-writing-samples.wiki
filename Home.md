@@ -31,7 +31,7 @@ Tables in the wiki:
 ![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/mountain-landscape-2031539_1920.jpg)
 
 <div align="left">
-	<a href="https://www.youtube.com/watch?v=VR0KL8QVpEw">
+	<a href="https://www.youtube.com/watch?v=VR0KL8QVpEw" target="_blank">
 		<img src="https://img.youtube.com/vi/VR0KL8QVpEw/0.jpg" style="width:100%;">
 	</a>
 </div>
