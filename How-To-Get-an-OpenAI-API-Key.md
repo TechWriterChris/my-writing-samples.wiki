@@ -1,8 +1,22 @@
+## About OpenAI API Keys
+
 An OpenAI API key is an identifier code you need in order to use OpenAI’s language APIs in your own applications. The key allows your apps to access and integrate OpenAI’s language AI features, such as text completion or content generation. Keys enable secure, reliable access to the APIs and let you build innovative products powered by the latest artificial intelligence.
 
-This page will show you how to get your own OpenAI API keys.
+_This page will show you how to get your own OpenAI API key._
 
-## 1. Sign Up With OpenAI
+***
+
+Please note: Having an account on ChatGPT is _not_ the same as having an account with OpenAI. They are two separate accounts.
+
+If you already have an OpenAI account, skip ahead to [STEP 2: Set Up a Payment Method](#step-2-set-up-a-payment-method). If you already have an OpenAI account _with_ a payment method set up, skip ahead to [STEP 3: Generate an API Key](#step-3-generate-an-api-key).
+
+Otherwise, start with STEP 1.
+
+
+***
+
+
+## STEP 1: Sign Up With OpenAI
 
 Go to [openai.com/product](https://openai.com/product) and click the "Get Started" button.
 
@@ -14,10 +28,15 @@ Create an OpenAI account using your email and password.
 ![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/create-account.png)
 
 
-Confirm your email address to activate your account.
+Check your email for a message from OpenAI. Click the button in the email to confirm your email address. This is required to activate your OpenAI account.
+
+Fill in your information on the "Tell us about you" form.
 
 
-## 2. Set Up a Payment Method
+***
+
+
+## STEP 2: Set Up a Payment Method
 
 Go to your Account Settings page.
 
@@ -44,6 +63,9 @@ Enter your credit or debit card details, then click Add payment method.
 ![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/enter-credit-card.png)
 
 
-## 3. Generate an API Key
+***
+
+
+## STEP 3: Generate an API Key
 
 
