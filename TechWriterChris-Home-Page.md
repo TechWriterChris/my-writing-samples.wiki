@@ -7,12 +7,12 @@
 https://github.com/TechWriterChris/my-writing-samples/wiki/Home/
 
 # Table of Contents
-1. [My Main Topic Title](#my-main-topic-title)
-2. [My subtopic title](#my-subtopic-title)
+1. [My Main Topic](#my-main-topic)
+2. [My subtopic](#my-subtopic)
 
-# My Main Topic Title
-## My subtopic title
-Here comes my text. Next is a set of steps:
+# My Main Topic
+## My subtopic
+Here is my text. Next is a set of steps. Say that six times, fast.
 1. Step 1
 2. Step 2
 3. Step 3
