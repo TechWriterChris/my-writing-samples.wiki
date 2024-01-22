@@ -6,7 +6,7 @@ _This page will show you how to get your own OpenAI API key._
 
 ***
 
-Please note: Having an account on ChatGPT is _not_ the same as having an account with OpenAI. They are two separate accounts.
+Please note: The ChatGPT Plus subscription does not include OpenAI API keys. You need a separate account with OpenAI to access the API keys.
 
 If you already have an OpenAI account, skip ahead to [STEP 2: Set Up a Payment Method](#step-2-set-up-a-payment-method). If you already have an OpenAI account _with_ a payment method set up, skip ahead to [STEP 3: Generate an API Key](#step-3-generate-an-api-key).
 
@@ -102,3 +102,9 @@ Your OpenAI API key has been created!
 ***
 
 Congratulations on creating your OpenAI API key!
+
+***
+
+## Reference
+
+For pricing and related details about OpenAI API keys, visit https://openai.com/pricing.
