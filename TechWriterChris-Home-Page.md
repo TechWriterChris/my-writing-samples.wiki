@@ -1,3 +1,9 @@
+***
+
+"**How To Get an OpenAI API Key**" : https://github.com/TechWriterChris/my-writing-samples/wiki/How-To-Get-an-OpenAI-API-Key
+
+***
+
 https://github.com/TechWriterChris/my-writing-samples/wiki/Home/
 
 # Table of Contents
