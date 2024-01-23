@@ -60,7 +60,7 @@ Add your payment method.
 
 Enter your credit or debit card details, then click "Add payment method."
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/enter-credit-card2.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/enter-credit-card3.png)
 
 
 ***
@@ -68,7 +68,7 @@ Enter your credit or debit card details, then click "Add payment method."
 
 ## STEP 3: Generate an API Key
 
-_Hover_ over the OpenAI logo to pop open another menu.
+_Hover_ over the OpenAI logo to activate the slide-out menu.
 
 ![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/hover-over-logo.png)
 
@@ -80,24 +80,24 @@ Then, click on "API keys."
 
 Click on the "Start verification" button. Enter your phone number and follow the instructions to get your account verified.
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/phone-verification.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/phone-verification4.png)
 
 
 Click "Create new secret key."
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/create-new-secret-key.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/create-new-secret-key2.png)
 
 
 Create a name for your new key (optional), then click the "Create secret key" button.
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/secret-key-name2.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/secret-key-name3.png)
 
 
 Your OpenAI API key has been created!
 
 **_Do not close the popup window until you have copied the key_.** You will not have another chance to copy the key. Save the key in a secure place.
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/new-key-created2.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/new-key-created3.png)
 
 ***
 
