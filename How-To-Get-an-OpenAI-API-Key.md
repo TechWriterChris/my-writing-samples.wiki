@@ -107,4 +107,4 @@ Congratulations on creating your OpenAI API key!
 
 ## Reference
 
-For pricing and related details about OpenAI API keys, visit https://openai.com/pricing.
+For pricing and related details about OpenAI API keys, visit [OpenAI's Pricing page](https://openai.com/pricing "Right-click to Open link in new tab").
