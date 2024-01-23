@@ -4,7 +4,7 @@
 
 ***
 
-https://github.com/TechWriterChris/my-writing-samples/wiki/Home/
+[Go to my portfolio website](chrisroeder.com "Right-click to Open link in new tab")
 
 # Table of Contents
 1. [My Main Topic](#my-main-topic)
