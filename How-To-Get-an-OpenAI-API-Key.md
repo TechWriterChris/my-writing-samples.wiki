@@ -38,9 +38,9 @@ Fill in your information on the "Tell us about you" form.
 
 ## STEP 2: Set Up a Payment Method
 
-Go to your account "Settings" page.
+_Hover_ over the OpenAI logo at the top left corner of the page. This activates a slide-out menu. In the slide-out menu, click "Settings" to access your account settings page.
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/account-settings.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/account-settings2.png)
 
 
 Click on "Billing."
