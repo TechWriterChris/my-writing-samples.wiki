@@ -90,7 +90,7 @@ Click "Create new secret key."
 
 Create a name for your new key (optional), then click the "Create secret key" button.
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/secret-key-name.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/secret-key-name2.png)
 
 
 Your OpenAI API key has been created!
