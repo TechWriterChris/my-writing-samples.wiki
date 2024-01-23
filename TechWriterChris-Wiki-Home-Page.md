@@ -1,8 +1,8 @@
 ***
 
-"**How To Get an OpenAI API Key**" : https://github.com/TechWriterChris/my-writing-samples/wiki/How-To-Get-an-OpenAI-API-Key
+### [See my Wiki on "How To Get an OpenAI API Key"](https://github.com/TechWriterChris/my-writing-samples/wiki/How-To-Get-an-OpenAI-API-Key "Right-click to Open link in new tab")
 
-[Go to my portfolio website](chrisroeder.com "Right-click to Open link in new tab")
+### [Go to my portfolio website](http://chrisroeder.com "Right-click to Open link in new tab")
 
 ***
 
