@@ -50,12 +50,12 @@ Click on "Billing."
 
 Then click "Payment methods."
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/payment-methods.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/payment-methods2.png)
 
 
 Add your payment method.
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/add-payment-method.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/add-payment-method2.png)
 
 
 Enter your credit or debit card details, then click "Add payment method."
