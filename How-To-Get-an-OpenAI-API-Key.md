@@ -60,7 +60,7 @@ Add your payment method.
 
 Enter your credit or debit card details, then click "Add payment method."
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/enter-credit-card.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/enter-credit-card2.png)
 
 
 ***
