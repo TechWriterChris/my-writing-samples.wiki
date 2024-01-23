@@ -6,29 +6,32 @@
 
 ***
 
-# Table of Contents
-1. [My Main Topic](#my-main-topic)
-2. [My subtopic](#my-subtopic)
+Below are examples of using the Markdown language.
 
-# My Main Topic
-## My subtopic
-Here is my text. Next is a set of steps. Say that six times, fast.
+# Table of Contents
+1. [The Main Topic](#the-main-topic)
+2. [A subtopic](#a-subtopic)
+
+# The Main Topic
+## A subtopic
+Here is some text. Next is a set of steps. Say that six times, fast.
 1. Step 1
 2. Step 2
 3. Step 3
 
 
-[TechWriterChris@proton.me](mailto:TechWriterChris@proton.me)
+[Email example](mailto:TechWriterChris@proton.me)
 
 
-> Text for a quote.
+> This is the way to show a quote.
 
 
+A table layout:
 | col1 | col2| col3 |
 --- | --- | ---
 
 
-A table in my wiki:
+A table with content:
 
 | **Information type** | **Description** |
  --- | ---
@@ -37,8 +40,10 @@ A table in my wiki:
 | Reference | Provide additional information, such as a table with reference values |
 
 
+A pretty picture:
 ![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/mountain-landscape-2031539_1920.jpg)
 
+Embedded YouTube video:
 <div align="left">
 	<a href="https://www.youtube.com/watch?v=VR0KL8QVpEw" target="_blank">
 		<img src="https://img.youtube.com/vi/VR0KL8QVpEw/0.jpg" style="width:100%;">
