@@ -95,9 +95,9 @@ Create a name for your new key (optional), then click the "Create secret key" bu
 
 Your OpenAI API key has been created!
 
-**_Do not close the popup window until you have copied the key_.** You will not have another chance to copy the key. Save the key someplace secure.
+**_Do not close the popup window until you have copied the key_.** You will not have another chance to copy the key. Save the key in a secure place.
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/new-key-created.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/new-key-created2.png)
 
 ***
 
