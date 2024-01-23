@@ -18,7 +18,7 @@ Otherwise, start with STEP 1.
 
 ## STEP 1: Sign Up With OpenAI
 
-Go to [openai.com/product](https://openai.com/product) and click the "Get started" button.
+Go to [openai.com/product](https://openai.com/product "Right-click to Open link in new tab") and click the "Get started" button.
 
 ![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/get-started.png)
 
