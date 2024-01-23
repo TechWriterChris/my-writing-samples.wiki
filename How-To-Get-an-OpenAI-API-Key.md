@@ -45,7 +45,7 @@ Go to your account "Settings" page.
 
 Click on "Billing."
 
-![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/billing.png)
+![image](https://github.com/TechWriterChris/my-writing-samples/blob/main/billing5.png)
 
 
 Then click "Payment methods."
